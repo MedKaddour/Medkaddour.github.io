@@ -54,7 +54,9 @@
       "highlights": [
         "Translation of Ansible playbooks into Concerto assemblies, with automated dependency extraction",
         "Grid'5000 provisioning tooling driven from Ansible inventories (EnOSlib)",
-        "Evaluation of coordinated reconfiguration on multi-node deployments"
+        "Evaluation of coordinated reconfiguration on multi-node deployments",
+        "Deployment time on a five-server application cut from 180 s to 70 s (30 runs)",
+        "GitLab CI pipeline: unit and end-to-end tests, Docker image published to the registry, documentation on GitLab Pages"
       ]
     },
     {
@@ -194,6 +196,7 @@
       "name": "Edge-to-cloud video processing",
       "summary": "Distributed surveillance pipeline with edge motion detection, cloud YOLO recognition, full instrumentation and an SLO-driven feedback loop. Artifact of the UCC '25 paper.",
       "startDate": "2024-01-01",
+      "endDate": "2026-11-30",
       "url": "https://gitlab.inria.fr/STACK-RESEARCH-GROUP/software/edge-to-cloud-video-processing",
       "highlights": ["OpenTelemetry + Prometheus instrumentation", "k3s deployment on Grid'5000", "Fault injection with Chaos Mesh"]
     },
@@ -201,6 +204,7 @@
       "name": "CoAnsible",
       "summary": "Bringing Concerto's coordination model into Ansible: playbook dependency extraction, assembly generation, and Grid'5000 provisioning tooling.",
       "startDate": "2025-01-01",
+      "endDate": "2026-11-30",
       "url": "https://gitlab.inria.fr/STACK-RESEARCH-GROUP/software/coansible-use-cases"
     },
     {
@@ -221,6 +225,7 @@
       "name": "Teaching material: DevOps and Middleware",
       "summary": "Hands-on labs on Ansible, Docker, Kubernetes and OpenStack for Master students and continuing education.",
       "startDate": "2024-09-01",
+      "endDate": "2026-11-30",
       "url": "https://gitlab.imt-atlantique.fr/ue-devops-fila2/cours-ansible-voting-app"
     }
   ],
