@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Sidi Mohammed Kaddour",
-    "label": "R&D Engineer, Inria (STACK team)",
+    "label": "DevOps / Infrastructure Engineer (R&D Engineer at Inria until Nov 2026)",
     "url": "https://medkaddour.github.io",
     "summary": "Research and development engineer working on the edge-to-cloud continuum: application-level observability, feedback loops, and coordinated deployment of distributed systems. PhD in networks and distributed systems, with a background in machine learning for smart energy and in industrial ERP engineering.",
     "location": {
@@ -37,8 +37,8 @@
       },
       {
         "network": "LinkedIn",
-        "username": "kaddour-sidi-mohammed",
-        "url": "https://www.linkedin.com/in/kaddour-sidi-mohammed-phd-1551a1110"
+        "username": "sidi-mohammed-kaddour",
+        "url": "https://www.linkedin.com/in/sidi-mohammed-kaddour"
       }
     ]
   },

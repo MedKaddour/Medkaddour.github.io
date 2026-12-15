@@ -21,7 +21,9 @@ links:
     icon: fa-brands fa-github
 ---
 
-I am currently working as a **Research Engineer at Inria** within the **STACK team**, where I am developing an **extension for Ansible** that integrates the **coordination mechanisms of Concerto**, a high-level model for orchestrating distributed applications.
+From December 2024 to November 2026, as a **Research Engineer at Inria** within the **STACK team**, I developed an **extension for Ansible** that integrates the **coordination mechanisms of Concerto**, a high-level model for orchestrating distributed applications.
+
+On an application spread over five servers, CoAnsible brings deployment time down from **180 s to 70 s** (measured over 30 runs on Grid'5000), by running in parallel what Ansible normally runs in sequence. I also set up its **GitLab CI** pipeline: unit and end-to-end tests, a Docker image published to the registry, and documentation on GitLab Pages.
 
 The objective of this project is to enhance Ansible with **declarative coordination logic**, enabling it to manage complex distributed deployment workflows with native synchronization, event-driven behavior, and inter-component orchestration.
 
@@ -48,4 +50,4 @@ This would enable developers and DevOps engineers to write expressive, **depende
 
 ---
 
-This project is currently under active development and is part of a broader vision within the **STACK team** to improve the automation and reliability of **distributed software deployment** from edge to cloud.
+The project is part of a broader vision within the **STACK team** to improve the automation and reliability of **distributed software deployment** from edge to cloud.

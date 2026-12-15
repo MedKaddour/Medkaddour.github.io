@@ -3,16 +3,16 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  <a href='https://www.inria.fr'>INRIA</a>. Research and Development Engineer. Edge-to-Cloud. Distributed Systems.
+  DevOps &amp; Infrastructure Engineer. Kubernetes. Ansible. Observability. Nantes, France.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: true
   more_info: >
-    <p>Team STACK</p>
-    <p>Inria</p>
-    <p><a href="mailto:%73%69%64%69-%6D%6F%68%61%6D%6D%65%64.%6B%61%64%64%6F%75%72@%69%6E%72%69%61.%66%72">Email me</a></p>
+    <p>Nantes, France</p>
+    <p>Open to DevOps / infrastructure roles</p>
+    <p><a href="mailto:%6D%65%64%6B%61%64%64%6F%75%72%72@%67%6D%61%69%6C.%63%6F%6D">Email me</a></p>
 
 selected_papers: true
 social: true
@@ -28,14 +28,20 @@ latest_posts:
   limit: 3
 ---
 
-<p class="home-kicker">Research &amp; Development Engineer, Inria STACK</p>
+<p class="home-kicker">DevOps &amp; Infrastructure Engineer &middot; Nantes</p>
 
 <p class="home-lead">
-  I build and measure distributed systems that span the edge-to-cloud continuum. My work turns on two
-  questions: how do you see what a geo-distributed application is actually doing, and how do you
-  reconfigure it safely once you know? In practice that means application-level observability with
-  OpenTelemetry and Prometheus, coordination-aware deployment with Ansible and Concerto, and
-  experiments large enough to be worth trusting on <a href="https://www.grid5000.fr">Grid'5000</a>.
+  I build, deploy and observe distributed systems. For three years, as an R&amp;D engineer in the
+  STACK team (IMT Atlantique, then Inria, until November 2026), my work turned on two questions: how
+  do you see what a geo-distributed application is actually doing, and how do you reconfigure it
+  safely once you know? In practice that meant application-level observability with OpenTelemetry,
+  Prometheus and Grafana, Kubernetes deployments, coordination-aware automation with Ansible and
+  Concerto, and experiments large enough to be worth trusting on
+  <a href="https://www.grid5000.fr">Grid'5000</a>.
+</p>
+
+<p class="home-lead home-lead-secondary">
+  I am now looking for a permanent DevOps, SRE or infrastructure engineering role in the Nantes area.
 </p>
 
 <p class="home-lead home-lead-secondary">
@@ -77,18 +83,19 @@ latest_posts:
   <a class="project-link" href="https://gitlab.inria.fr/sikaddou" target="_blank" rel="external noopener">
     <i class="fa-brands fa-gitlab"></i><span>Inria GitLab</span>
   </a>
-  <a class="project-link" href="https://www.linkedin.com/in/kaddour-sidi-mohammed-phd-1551a1110" target="_blank" rel="external noopener">
+  <a class="project-link" href="https://www.linkedin.com/in/sidi-mohammed-kaddour" target="_blank" rel="external noopener">
     <i class="fa-brands fa-linkedin"></i><span>LinkedIn</span>
   </a>
 </div>
 
 <div class="signal-grid">
   <div class="signal-card">
-    <h3>Current work</h3>
+    <h3>Latest work</h3>
     <p>
-      At <a href="https://www.inria.fr">Inria</a> (<a href="https://stack-research-group.gitlabpages.inria.fr/web/">STACK team</a>),
-      I am developing <a href="/projects/5_project/"><strong>CoAnsible</strong></a>, an extension that
-      brings coordination logic from Concerto into complex distributed deployments.
+      At <a href="https://www.inria.fr">Inria</a> (<a href="https://stack-research-group.gitlabpages.inria.fr/web/">STACK team</a>,
+      2024&ndash;2026), I developed <a href="/projects/5_project/"><strong>CoAnsible</strong></a>, an
+      Ansible extension that deploys in parallel what Ansible runs in sequence: 180&nbsp;s down to
+      70&nbsp;s on a five-server application.
     </p>
   </div>
   <div class="signal-card">
@@ -119,4 +126,4 @@ latest_posts:
 
 ---
 
-If you'd like to talk about research, engineering, or a possible collaboration, the contact links above are the fastest way to reach me.
+If you'd like to talk about a role, engineering, or research, email or LinkedIn are the fastest way to reach me.

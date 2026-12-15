@@ -13,7 +13,7 @@ last_name: Kaddour
 contact_note: >
   The best way to reach me is via email or LinkedIn.
 description: >
-  Research engineer working on distributed systems, observability, and feedback-driven edge-to-cloud applications.
+  DevOps and infrastructure engineer in Nantes: Kubernetes, Ansible, observability, and distributed systems from edge to cloud.
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>.
   Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -24,7 +24,7 @@ favicon: assets/img/prof_pic.png
 github_username: MedKaddour
 gitlab_username: sikaddou
 gitlab_url: https://gitlab.inria.fr/sikaddou
-linkedin_username: kaddour-sidi-mohammed-phd-1551a1110
+linkedin_username: sidi-mohammed-kaddour
 orcid_id: 0000-0002-2745-4024
 scholar_userid: UFnOqHEAAAAJ
 dblp_url: https://dblp.org/pid/301/2151.html

@@ -140,7 +140,7 @@ nav_order: 4
   <a class="project-link" href="https://dblp.org/pid/301/2151.html" target="_blank" rel="external noopener">
     <i class="fa-solid fa-database"></i><span>DBLP</span>
   </a>
-  <a class="project-link" href="https://www.linkedin.com/in/kaddour-sidi-mohammed-phd-1551a1110" target="_blank" rel="external noopener">
+  <a class="project-link" href="https://www.linkedin.com/in/sidi-mohammed-kaddour" target="_blank" rel="external noopener">
     <i class="fa-brands fa-linkedin"></i><span>LinkedIn</span>
   </a>
 </div>

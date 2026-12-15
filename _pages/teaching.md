@@ -13,8 +13,8 @@ nav_order: 6
 <div class="teaching-hero">
   <p class="home-kicker">Teaching and mentoring</p>
   <p class="home-lead">
-    I teach systems, cloud, middleware, and DevOps topics with a practical orientation, and I also
-    supervise applied student work in smart energy and data-driven systems.
+    I have taught systems, cloud, middleware, and DevOps topics with a practical orientation, and
+    supervised applied student work in smart energy and data-driven systems.
   </p>
 
   <div class="teaching-stats">
@@ -27,7 +27,7 @@ nav_order: 6
       <span class="teaching-stat-label">supervision projects</span>
     </div>
     <div class="teaching-stat">
-      <span class="teaching-stat-value">2017-present</span>
+      <span class="teaching-stat-value">2017-2026</span>
       <span class="teaching-stat-label">teaching period</span>
     </div>
   </div>

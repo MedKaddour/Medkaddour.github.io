@@ -4,9 +4,9 @@
     - name: Full Name
       value: Sidi Mohammed Kaddour
     - name: Position
-      value: Research and Development Engineer, Inria (STACK team), Nantes, France
+      value: DevOps / Infrastructure Engineer, Nantes, France (R&D Engineer at Inria until Nov 2026)
     - name: Contact
-      value: sidi-mohammed.kaddour@inria.fr
+      value: <a href="mailto:%6D%65%64%6B%61%64%64%6F%75%72%72@%67%6D%61%69%6C.%63%6F%6D">Email me</a>
     - name: Profiles
       links:
         - name: Google Scholar
@@ -20,7 +20,7 @@
         - name: Inria GitLab
           link: https://gitlab.inria.fr/sikaddou
         - name: LinkedIn
-          link: https://www.linkedin.com/in/kaddour-sidi-mohammed-phd-1551a1110
+          link: https://www.linkedin.com/in/sidi-mohammed-kaddour
 
 - title: Education
   type: time_table
@@ -53,6 +53,8 @@
       description:
         - Integrating Concerto's coordination model with Ansible for efficient reconfiguration (CoAnsible)
         - Playbook-to-assembly translation and dependency analysis, evaluated on Grid'5000
+        - Deployment time on a five-server application cut from 180 s to 70 s (30 runs)
+        - GitLab CI pipeline - unit and end-to-end tests, Docker image published to the registry, docs on GitLab Pages
       linkitems:
         - link: https://gitlab.inria.fr/STACK-RESEARCH-GROUP/software/coansible-use-cases
           linkname: CoAnsible use-cases
@@ -172,7 +174,7 @@
       responsible: Hichem Hachemi
       description: Introduction to signal analysis using MATLAB. Focused on audio signals and feature extraction techniques.
     - title: Middleware (XMS3IU010)
-      period: Sep-Dec 2024
+      period: 2024-2026 (fall semesters)
       institution: Nantes Université, France
       level: Master (Year 2)
       duration: 24 hours (6h40 theory, 17h20 practicals)
@@ -216,7 +218,7 @@
   type: time_table
   contents:
     - title: Edge-to-cloud video processing use-case
-      year: 2024 - present
+      year: 2024 - 2026
       description:
         - Motion detection at the edge, object recognition in the cloud, OpenTelemetry instrumentation and SLO-driven feedback loop
       linkitems:
